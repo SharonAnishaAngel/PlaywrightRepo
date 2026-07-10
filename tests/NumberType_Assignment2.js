@@ -11,3 +11,5 @@ function numberType(number) {
 
 }
     numberType(1)
+
+    console.log(2==true)
